@@ -62,6 +62,8 @@ recall from **72.18% to 80.15%** over random sampling. Second author.
 | Repository | What it is |
 | --- | --- |
 | [`tape`](https://github.com/ecoreal/tape) | Time-travel debugger for AI agent sessions — reads the JSONL your agent already writes |
+| [`ctxwall`](https://github.com/ecoreal/ctxwall) | One live wall for every Claude Code / Codex / ZCode / CodeBuddy / pi session — liveness, tokens, context-window water level; read-only, localhost-only |
+| [`zcusage`](https://github.com/ecoreal/zcusage) | Local usage, cost and performance analytics for agent sessions, stored in SQLite |
 | [`duel`](https://github.com/ecoreal/duel) | Deterministic AI agent arena in the terminal — any executable can fight, every match is a replayable file |
 | [`mogwai`](https://github.com/ecoreal/mogwai) | A terminal pet whose brain is a git repo; memory decays, forgetting is reversible |
 
@@ -78,6 +80,7 @@ recall from **72.18% to 80.15%** over random sampling. Second author.
 | --- | --- |
 | [`model-performance-test`](https://github.com/ecoreal/model-performance-test) | Frontend benchmark for LLMs: one prompt, one 100-point rubric, several models |
 | [`agentic-risk-scan`](https://github.com/ecoreal/agentic-risk-scan) | Dependency-free scanner for agent workflows, MCP servers and instruction-file risks |
+| [`skillarmor`](https://github.com/ecoreal/skillarmor) | Read-only scanner for agent skills, MCP descriptions, hooks, credentials and permission risks |
 
 Also [`m2html`](https://github.com/ecoreal/m2html) — Markdown → HTML in Rust, GFM and syntax highlighting, with CLI and Python bindings.
 
